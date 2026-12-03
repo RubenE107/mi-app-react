@@ -23,7 +23,7 @@ export function LoginForm({ onLoginSuccess }: LoginFormProps) {
       const user = await loginUser(correo, password);
       
       if (!user) {
-        setError('Correo o contraseña incorrectos.');
+        setError('Correo o contraseña incorrecto.');
         return;
       }
 
