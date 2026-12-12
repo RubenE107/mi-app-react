@@ -47,7 +47,7 @@ export function LoginForm({ onLoginSuccess }: LoginFormProps) {
       {error && <div className="form-alert error">{error}</div>}
 
       <div className="form-group">
-        <label htmlFor="correo">Correo electrónico</label>
+        <label htmlFor="correo">Correo Electrónico</label>
         <input
           id="correo"
           type="email"
