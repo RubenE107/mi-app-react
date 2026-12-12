@@ -42,7 +42,7 @@ export function LoginForm({ onLoginSuccess }: LoginFormProps) {
 
   return (
     <form className="register-form" onSubmit={handleSubmit} noValidate>
-      <h2>Iniciar sesión</h2>
+      <h2>Iniciar sesión test</h2>
 
       {error && <div className="form-alert error">{error}</div>}
 
