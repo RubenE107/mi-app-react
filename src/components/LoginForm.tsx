@@ -34,7 +34,7 @@ export function LoginForm({ onLoginSuccess }: LoginFormProps) {
       onLoginSuccess(user);
       
     } catch (err: unknown) {
-      setError('error inesperado.');
+      setError('Error inesperado.');
     } finally {
       setIsSubmitting(false);
     }
